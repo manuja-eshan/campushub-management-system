@@ -1,0 +1,25 @@
+body {
+    overflow-x: hidden;
+    background: #f4f6f9;
+}
+
+/* sidebar */
+.sidebar {
+    min-height: 100vh; 
+    color: white;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none; 
+    padding: 12px 20px;
+}
+
+.sidebar a:hover {
+    background: rgba(255, 255, 255, 0.2); 
+}
+
+.card {
+    border: none; 
+}
